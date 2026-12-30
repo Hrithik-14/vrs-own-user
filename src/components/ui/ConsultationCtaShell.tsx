@@ -49,11 +49,7 @@ export default function ConsultationCtaShell({
           type="button"
           onClick={() => setClosed(true)}
           aria-label="Close consultation button"
-          className="absolute -right-3.5 -top-3 flex h-7 w-7 items-center justify-center rounded-full
-          border border-[var(--primary-gold)]/40 bg-[var(--background)] text-gray-300
-          transition-[color] hover:text-[var(--primary-gold)]
-          before:absolute before:-inset-1.5 before:top-0
-          focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary-gold)]"
+          className="absolute -right-3.5 -top-3 flex h-7 w-7 items-center justify-center rounded-full border border-[var(--primary-gold)]/40 bg-[var(--background)] text-gray-300 transition-[color] hover:text-[var(--primary-gold)] before:absolute before:-inset-1.5 before:top-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--primary-gold)]"
         >
           <X size={14} aria-hidden="true" />
         </button>

@@ -6,8 +6,7 @@ import logo from "@/app/logo/4.png";
 import { useState, useEffect } from "react";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
-import { BOOKING_URL } from "@/lib/links";
-import BookingLabel from "@/components/ui/BookingLabel";
+import { BookingLink } from "@/components/ui/BookingLabel";
 
 // The logo already links home, so the menu opens with the service page
 // (client review, 26 Oct). Seven items plus the booking button.
@@ -61,11 +60,11 @@ export default function Navbar() {
           />
         </Link>
 
-        <div className="flex items-center gap-5 xl:gap-8 2xl:gap-12">
+        <div className="flex items-center gap-5 min-[85rem]:gap-8 2xl:gap-12">
           {/* DESKTOP: the seven links plus the booking button need about
-              1,230px, so the inline menu starts at xl (the menu button covers
-              narrower screens). */}
-          <nav className="hidden xl:flex items-center space-x-6 2xl:space-x-12">
+              1,280px at full spacing, so the inline menu starts at xl with tighter
+              gaps up to 85rem (the menu button covers narrower screens). */}
+          <nav className="hidden xl:flex items-center space-x-4 min-[85rem]:space-x-6 2xl:space-x-12">
             {navLinks.map((link) => {
               const isActive = pathname === link.href;
 
@@ -99,12 +98,9 @@ export default function Navbar() {
           </nav>
 
           {/* BOOKING: in the bar from md; phones get it in the menu. */}
-          <Link
-            href={BOOKING_URL}
+          <BookingLink
             className={`hidden md:inline-block whitespace-nowrap ${BOOKING_BUTTON}`}
-          >
-            <BookingLabel />
-          </Link>
+          />
 
           {/* MOBILE BUTTON */}
           <div className="xl:hidden">
@@ -122,7 +118,7 @@ export default function Navbar() {
       </div>
 
       {/* MOBILE MENU. Links close it themselves: a link to the current page
-          (or to /strategy-session#book while on it) doesn't change pathname. */}
+          (or to Calendly, in a new tab) doesn't change pathname. */}
       {isOpen && (
         <div className="xl:hidden bg-[var(--background)]/95 backdrop-blur-xl border-t border-[var(--card-border)]">
           <div className="flex flex-col px-6 py-5 space-y-5">
@@ -136,13 +132,10 @@ export default function Navbar() {
                 {link.name}
               </Link>
             ))}
-            <Link
-              href={BOOKING_URL}
+            <BookingLink
               onClick={() => setIsOpen(false)}
               className={`md:hidden text-center ${BOOKING_BUTTON}`}
-            >
-              <BookingLabel />
-            </Link>
+            />
           </div>
         </div>
       )}

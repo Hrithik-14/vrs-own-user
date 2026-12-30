@@ -9,6 +9,7 @@ import {
 } from "lucide-react";
 import Link from "next/link";
 import Image from "next/image";
+import { BookingLink } from "@/components/ui/BookingLabel";
 import logo from "@/app/logo/4.png";
 import {
   FACEBOOK_URL,
@@ -24,7 +25,7 @@ export default function Footer() {
   //   safe-area inset is added because the stack's offset includes it.
   // - lg+: no extra height; instead the content stays out of the stack's
   //   column, 347px from the right edge (24 offset + 299 wide + 24). The
-  //   pill is 242px wide since its label went to two lines, so this leaves
+  //   pill is 258px wide since its label went to two lines, so this leaves
   //   slack. With the max-w-6xl (1152px) container centred, that needs
   //   899px - 50vw of extra right padding: 323px max, 0 from 1798px wide.
   return (
@@ -91,7 +92,7 @@ export default function Footer() {
         <li><Link href="/blog" className="hover:text-[var(--primary-gold)] transition-colors">Blog</Link></li>
         <li><Link href="/contact" className="hover:text-[var(--primary-gold)] transition-colors">Contact</Link></li>
         <li><Link href="/investment-property-buyers-agent" className="hover:text-[var(--primary-gold)] transition-colors">Investment Property Buyers Agent</Link></li>
-        <li><Link href="/strategy-session" className="hover:text-[var(--primary-gold)] transition-colors">Strategy Session</Link></li>
+        
       </ul>
     </div>
 

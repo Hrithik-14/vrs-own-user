@@ -1,5 +1,14 @@
 import sanitizeHtml from "sanitize-html";
-import { BOOKING_URL, CALENDLY_URL } from "@/lib/links";
+import { BOOKING_URL, CALENDLY_URL, WHATSAPP_URL } from "@/lib/links";
+
+// Stored links to the site's Calendly event or WhatsApp number, whatever query
+// they carry, use the site's current URL for each.
+const siteLink = (href?: string) =>
+  href?.startsWith(CALENDLY_URL)
+    ? BOOKING_URL
+    : href?.startsWith(WHATSAPP_URL.split("?")[0])
+      ? WHATSAPP_URL
+      : undefined;
 
 /**
  * Articles written before the rich text editor existed are stored as plain
@@ -61,12 +70,14 @@ export const sanitizeBlogHtml = (content: string): string =>
     transformTags: {
       h1: "h2",
       // Every link leaves with safe rel attributes, whatever was stored.
-      // Booking links to the Calendly event open the site's booking form in
-      // the same tab instead, like every booking button (client review,
-      // 26 Oct); posts stored before that still link to Calendly.
-      a: (tagName, attribs): sanitizeHtml.Tag =>
-        attribs.href?.startsWith(CALENDLY_URL)
-          ? { tagName, attribs: { href: BOOKING_URL } }
+      // Booking and WhatsApp links open in a new tab, like the site's buttons.
+      a: (tagName, attribs): sanitizeHtml.Tag => {
+        const href = siteLink(attribs.href);
+        return href
+          ? {
+              tagName,
+              attribs: { href, target: "_blank", rel: "noopener noreferrer" },
+            }
           : {
               tagName,
               attribs: {
@@ -75,7 +86,8 @@ export const sanitizeBlogHtml = (content: string): string =>
                   ? { rel: "noopener noreferrer" }
                   : {}),
               },
-            },
+            };
+      },
       img: (tagName, attribs) => ({
         tagName,
         attribs: { ...attribs, loading: "lazy", decoding: "async" },

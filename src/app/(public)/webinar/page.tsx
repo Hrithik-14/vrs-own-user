@@ -1,7 +1,9 @@
 import Link from "next/link";
+import { BookingLink } from "@/components/ui/BookingLabel";
 import WebinarSection from "@/components/sections/WebinarSection";
 import { ExternalLink } from "@/components/sections/ServicePageParts";
-import { BOOKING_URL, CHECKLIST_URL, WHATSAPP_URL } from "@/lib/links";
+import WhatsAppLink from "@/components/ui/WhatsAppLink";
+import { CHECKLIST_URL } from "@/lib/links";
 
 const TEXT_LINK =
   "text-[var(--primary-gold)] underline underline-offset-4 transition hover:opacity-80";
@@ -41,19 +43,13 @@ export default function WebinarPage() {
                 see how our buyer’s agent service works
               </Link>
               ,{" "}
-              <Link href={BOOKING_URL} className={TEXT_LINK}>
+              <BookingLink className={TEXT_LINK}>
                 schedule a One-on-One Strategy Session
-              </Link>
+              </BookingLink>
               , or{" "}
-              <a
-                href={WHATSAPP_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={TEXT_LINK}
-              >
+              <WhatsAppLink className={TEXT_LINK}>
                 message us on WhatsApp
-                <span className="sr-only"> (opens in a new tab)</span>
-              </a>
+              </WhatsAppLink>
               .
             </p>
           </section>

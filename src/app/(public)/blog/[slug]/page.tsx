@@ -2,6 +2,7 @@ import { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import React from "react";
+import { BlogArticle } from "@/components/ui/WhatsAppLink";
 import { looksLikeHtml, sanitizeBlogHtml } from "@/lib/blogHtml";
 import { SUDHESH, TEAM, isBySudhesh } from "@/lib/byline";
 import { cloudinaryUrl } from "@/lib/cloudinary";
@@ -319,7 +320,7 @@ export default async function BlogDetail({
         <div className="max-w-3xl mx-auto">
           {/* The prose-* utilities need @tailwindcss/typography, which is not
               installed, so .blog-content in globals.css does the styling. */}
-          <article className="blog-content max-w-none">
+          <BlogArticle className="blog-content max-w-none">
             {looksLikeHtml(blog.content) ? (
               <div
                 dangerouslySetInnerHTML={{
@@ -329,7 +330,7 @@ export default async function BlogDetail({
             ) : (
               formatBlogContent(blog.content)
             )}
-          </article>
+          </BlogArticle>
         </div>
       </section>
     </main>

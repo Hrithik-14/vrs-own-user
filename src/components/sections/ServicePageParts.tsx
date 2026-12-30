@@ -1,7 +1,7 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import BookingLabel from "@/components/ui/BookingLabel";
-import { BOOKING_URL, WHATSAPP_URL } from "@/lib/links";
+import { BookingLink } from "@/components/ui/BookingLabel";
+import WhatsAppLink from "@/components/ui/WhatsAppLink";
 
 // Building blocks for the landing pages written from Page Content v2 (Buyer's
 // Agent Sydney, Interstate Buyer's Agent). Classes and markup follow
@@ -67,22 +67,20 @@ export function ExternalLink({ href, children }: { href: string; children: React
 
 function BookingButton() {
   return (
-    <Link
-      href={BOOKING_URL}
+    <BookingLink
       className="inline-block rounded-lg bg-[var(--primary-gold)] px-7 py-3 text-center text-[11px] font-medium uppercase tracking-[0.18em] text-[#221F1F] transition hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--primary-gold)]"
-    >
-      <BookingLabel />
-    </Link>
+    />
   );
 }
 
-// "Button: Schedule a One-on-One Strategy Session · Or message us on WhatsApp"
+// "Button: Book Your FREE 15-Minute One-on-One Session · Or message us on WhatsApp"
 export function CtaRow() {
   return (
     <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
       <BookingButton />
       <p className={BODY}>
-        Or <ExternalLink href={WHATSAPP_URL}>message us on WhatsApp</ExternalLink>
+        Or{" "}
+        <WhatsAppLink className={TEXT_LINK}>message us on WhatsApp</WhatsAppLink>
       </p>
     </div>
   );

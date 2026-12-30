@@ -1,3 +1,5 @@
+"use client";
+
 import Image from "next/image";
 import { WHATSAPP_URL } from "@/lib/links";
 import ConsultationCta from "./ConsultationCta";
@@ -5,7 +7,7 @@ import ConsultationCta from "./ConsultationCta";
 // Site-wide floating actions, mounted once in app/(public)/layout.tsx: the
 // booking CTA on top, the WhatsApp button below it, in one fixed
 // bottom-right stack. Footer.tsx clears the stack's footprint (about 152px
-// tall, 242px wide; it reserves 299px), so keep it in sync with the sizes here.
+// tall, 258px wide; it reserves 299px), so keep it in sync with the sizes here.
 //
 // z-40 keeps the stack over page content but under the navbar/mobile menu and
 // page modals (z-50). The container never takes clicks itself; each child opts
@@ -32,14 +34,10 @@ export default function FloatingIcons() {
           href={WHATSAPP_URL}
           target="_blank"
           rel="noopener noreferrer"
+          onClick={() => window.gtag?.("event", "whatsapp_click")}
           aria-label="Chat with VRS RealInvest on WhatsApp (opens in a new tab)"
           title="Chat on WhatsApp"
-          className="relative block h-14 w-14 overflow-hidden rounded-full
-          bg-[var(--primary-gold)]
-          shadow-[0_12px_30px_rgba(0,0,0,0.5)]
-          transition-[transform,box-shadow] duration-300
-          hover:shadow-[0_14px_34px_rgba(0,0,0,0.55),0_0_22px_rgba(37,211,102,0.35)] motion-safe:hover:scale-105
-          focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--primary-gold)]"
+          className="relative block h-14 w-14 overflow-hidden rounded-full bg-[var(--primary-gold)] shadow-[0_12px_30px_rgba(0,0,0,0.5)] transition-[transform,box-shadow] duration-300 hover:shadow-[0_14px_34px_rgba(0,0,0,0.55),0_0_22px_rgba(37,211,102,0.35)] motion-safe:hover:scale-105 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--primary-gold)]"
         >
           <Image
             src="/whatsapp.png"

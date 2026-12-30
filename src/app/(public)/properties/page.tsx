@@ -1,7 +1,5 @@
-import Link from "next/link";
 import SecuredProperties from "@/components/sections/SecuredProperties";
-import BookingLabel from "@/components/ui/BookingLabel";
-import { BOOKING_URL } from "@/lib/links";
+import { BookingLink } from "@/components/ui/BookingLabel";
 import { getSecuredProperties } from "@/lib/publicContent";
 
 export default async function PropertiesPage() {
@@ -33,12 +31,9 @@ export default async function PropertiesPage() {
               opportunities that match your goals.
             </p>
 
-            <Link
-              href={BOOKING_URL}
+            <BookingLink
               className="inline-block bg-[var(--primary-gold)] text-[#221F1F] px-6 py-2.5 rounded-lg text-sm font-medium hover:opacity-90 transition"
-            >
-              <BookingLabel />
-            </Link>
+            />
           </div>
         </div>
       </section>

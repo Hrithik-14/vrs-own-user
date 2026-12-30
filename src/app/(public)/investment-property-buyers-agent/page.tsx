@@ -1,24 +1,26 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import BookingLabel from "@/components/ui/BookingLabel";
+import { BookingLink } from "@/components/ui/BookingLabel";
 import { ExternalLink } from "@/components/sections/ServicePageParts";
-import { BOOKING_URL, CHECKLIST_URL, WHATSAPP_URL } from "@/lib/links";
+import WhatsAppLink from "@/components/ui/WhatsAppLink";
+import { CHECKLIST_URL } from "@/lib/links";
 
 // Copy: Page Copy v2 §2, plus the intro sentence from the client's 26 Oct
 // review; the session wording, step 6, the SMSF line and the FAQs follow
 // Page Copy v3 §2. Left off until Sudhesh confirms them: buyer-only
 // representation, the $350K–$700K range, off-market sourcing, auction
-// bidding and who pays third-party providers. The property cards and the
-// testimonials wait for client-approved data.
-const TITLE = "Investment Property Buyer’s Agent Australia | VRS Realinvest";
+// bidding and who pays third-party providers.
+// The property cards and the testimonials wait for client-approved data.
+const TITLE = "Investment Property Buyer's Agent Australia | VRS Realinvest";
 const DESCRIPTION =
-  "Research-led buyer’s agent for investment property across Australia: buying brief, research, sourcing, due diligence and negotiation. Schedule a One-on-One Strategy Session.";
+  "VRS Realinvest is an investment property buyer's agent Australia-wide: research, sourcing, due diligence and negotiation. Book a free 15-minute session.";
 const NAME = "Investment Property Buyer’s Agent";
+const H1 = `${NAME} Australia`;
 const SITE_URL = "https://www.vrsrealinvest.com.au";
 const PAGE_URL = `${SITE_URL}/investment-property-buyers-agent`;
 
 export const metadata: Metadata = {
-  // The v2 title already ends with the brand, so the root layout's
+  // The title already ends with the brand, so the root layout's
   // "%s | VRS Real Invest" template must not add it again.
   title: { absolute: TITLE },
   description: DESCRIPTION,
@@ -35,11 +37,14 @@ export const metadata: Metadata = {
 
 // No offers, price, priceRange or rating markup: fees stay private and the
 // Google rating is unconfirmed. The provider is the root layout's Organization.
-const jsonLd = {
+// The FAQPage is built from the same FAQS the page shows, so they always match.
+const jsonLd = () => ({
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Service",
+      name: H1,
+      description: DESCRIPTION,
       serviceType: "Buyer's agent – investment property",
       provider: { "@id": `${SITE_URL}/#organization` },
       areaServed: { "@type": "Country", name: "Australia" },
@@ -52,8 +57,16 @@ const jsonLd = {
         { "@type": "ListItem", position: 2, name: NAME, item: PAGE_URL },
       ],
     },
+    {
+      "@type": "FAQPage",
+      mainEntity: FAQS.map(([question, answer]) => ({
+        "@type": "Question",
+        name: question,
+        acceptedAnswer: { "@type": "Answer", text: answer },
+      })),
+    },
   ],
-};
+});
 
 const SUITS = [
   "Busy professionals and families who want an investment property but can’t spend weekends researching suburbs",
@@ -154,26 +167,9 @@ const TEXT_LINK =
 
 function BookingButton() {
   return (
-    <Link
-      href={BOOKING_URL}
+    <BookingLink
       className="inline-block rounded-lg bg-[var(--primary-gold)] px-7 py-3 text-center text-[11px] font-medium uppercase tracking-[0.18em] text-[#221F1F] transition hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--primary-gold)]"
-    >
-      <BookingLabel />
-    </Link>
-  );
-}
-
-function WhatsAppLink() {
-  return (
-    <a
-      href={WHATSAPP_URL}
-      target="_blank"
-      rel="noopener noreferrer"
-      className={TEXT_LINK}
-    >
-      message us on WhatsApp
-      <span className="sr-only"> (opens in a new tab)</span>
-    </a>
+    />
   );
 }
 
@@ -182,7 +178,7 @@ export default function InvestmentPropertyBuyersAgentPage() {
     <div className="text-white">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd()) }}
       />
 
       {/* ================= HERO ================= */}
@@ -215,7 +211,7 @@ export default function InvestmentPropertyBuyersAgentPage() {
           <div className="mb-5 h-[2px] w-12 bg-[var(--primary-gold)]" />
 
           <h1 className="text-3xl font-medium leading-tight tracking-tight md:text-5xl">
-            {NAME}
+            {H1}
           </h1>
 
           <p className={`mt-6 max-w-2xl ${BODY}`}>
@@ -316,7 +312,8 @@ export default function InvestmentPropertyBuyersAgentPage() {
             </p>
             <p className={`mt-5 ${BODY}`}>
               Schedule a One-on-One Strategy Session to discuss your buying
-              plans and what our service includes, or <WhatsAppLink />.
+              plans and what our service includes, or{" "}
+              <WhatsAppLink className={TEXT_LINK}>message us on WhatsApp</WhatsAppLink>.
             </p>
             <div className="mt-6">
               <BookingButton />
@@ -355,7 +352,8 @@ export default function InvestmentPropertyBuyersAgentPage() {
             <p className={`mt-4 ${BODY}`}>
               Tell us your goals, budget and timing. We’ll explain how we’d
               approach your purchase, what our service includes and whether we’re
-              a good fit. You can also <WhatsAppLink />.
+              a good fit. You can also{" "}
+              <WhatsAppLink className={TEXT_LINK}>message us on WhatsApp</WhatsAppLink>.
             </p>
             <div className="mt-6">
               <BookingButton />

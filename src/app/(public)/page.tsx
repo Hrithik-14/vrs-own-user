@@ -4,9 +4,10 @@ import TestimonialsSection from "@/components/sections/TestimonialsSection";
 import TeamSection from "@/components/sections/TeamSection";
 import NationwideCoverage from "@/components/sections/NationwideCoverage";
 import Link from "next/link";
-import BookingLabel from "@/components/ui/BookingLabel";
+import { BookingLink } from "@/components/ui/BookingLabel";
 import { ExternalLink } from "@/components/sections/ServicePageParts";
-import { BOOKING_URL, CHECKLIST_URL, WHATSAPP_URL } from "@/lib/links";
+import WhatsAppLink from "@/components/ui/WhatsAppLink";
+import { CHECKLIST_URL } from "@/lib/links";
 import {
   getDiscoverVideo,
   getSecuredProperties,
@@ -168,24 +169,15 @@ export default async function HomePage() {
               your goals, budget and timing. You’ll leave knowing whether our
               buyer’s agent service suits you and what it includes. Prefer to
               start with a quick question?{" "}
-              <a
-                href={WHATSAPP_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={TEXT_LINK}
-              >
+              <WhatsAppLink className={TEXT_LINK}>
                 Message us on WhatsApp
-                <span className="sr-only"> (opens in a new tab)</span>
-              </a>
+              </WhatsAppLink>
               .
             </p>
 
-            <Link
-              href={BOOKING_URL}
+            <BookingLink
               className="inline-block bg-[var(--primary-gold)] text-[#221F1F] px-7 py-2.5 rounded-lg text-sm font-semibold hover:opacity-90 transition duration-300"
-            >
-              <BookingLabel />
-            </Link>
+            />
           </div>
         </div>
       </section>
