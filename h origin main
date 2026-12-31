@@ -1,0 +1,733 @@
+[33mcommit 2cb4aa792df21854421c3902ade112f8aa2a2163[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: Hrithik <hrithikelayur12@gmail.com>
+Date:   Wed Dec 30 14:23:46 2026 +0530
+
+    fix the update taht when change the text of the button
+
+[33mcommit 80caca5d8fcc9adb8cbcf17eae134c1d0fd65289[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Mon Nov 16 13:36:15 2026 +0530
+
+    fix(vrs): keep interstate table link text from widening the page on phones
+
+[33mcommit 7575a25e234ec2910cc0e3c286f0d83003a7a228[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Tue Nov 3 17:02:21 2026 +0530
+
+    today first
+
+[33mcommit 52b99c90271d9d7554b7b908bbd245708730d17e[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Mon Nov 2 15:53:58 2026 +0530
+
+    feat(vrs): complete phase 2b preview pages and review metadata updates
+
+[33mcommit 5d7a746571fe5495d5b0ba0bb9d5a135386828aa[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Mon Nov 2 12:29:31 2026 +0530
+
+    feat(vrs): implement approved phase 2a website copy updates
+
+[33mcommit f78326378dd34dbff36727a2a17eaa32f89d0661[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Wed Oct 28 14:06:36 2026 +0530
+
+    fix(vrs): correct page metadata and label testimonials
+
+[33mcommit 5ce1705620cb2427082b38e0be257466214e87ac[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Wed Oct 28 10:21:54 2026 +0530
+
+    perf(vrs): optimize blog images and restrict GA4 tracking
+
+[33mcommit cded2579298e0f22552b6e79c23685b82631771e[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Tue Oct 27 16:40:11 2026 +0530
+
+    feat(vrs): implement client website review updates
+
+[33mcommit e0959751fbcf1f952b701678c5709357821f243d[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Mon Oct 26 13:25:04 2026 +0530
+
+    update footer link
+
+[33mcommit 2128b6c67a5c69045049d6780175d17bd619598d[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Mon Oct 26 12:32:48 2026 +0530
+
+    fix(vrs): improve sitemap generation and date handling
+
+[33mcommit c1ab0fe8383373dd09b5ed8bf9d3438cea31d1c3[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Fri Oct 23 16:14:12 2026 +0530
+
+    refactor: centralize consultation booking URL
+
+[33mcommit e031be7cb8d2fcaaee5102628d1745b1605155fe[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Fri Oct 23 15:53:15 2026 +0530
+
+    fix: correct blog author bylines and schema
+
+[33mcommit ed27ddaa8307e86ba3ad6d3cbcea9472a16886a1[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Fri Oct 16 14:43:45 2026 +0530
+
+    replace current  llms.txt and  robots.txt with client send
+
+[33mcommit 623aa05b3b2382613e742fdf2058a05bdbe7e78f[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Wed Oct 14 10:23:21 2026 +0530
+
+    swipe the floatinng icons
+
+[33mcommit 70688835820e26602ffae6d8a67754b218b7fdb2[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Tue Oct 13 14:35:40 2026 +0530
+
+    feat: improve floating WhatsApp and consultation buttons
+
+[33mcommit 387b8586e82711fd1eac1eb75e8129362bc41ae9[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Mon Oct 12 10:19:56 2026 +0530
+
+    fix: support YouTube Shorts in video testimonials
+
+[33mcommit 17021b973c582d4072e98bf022c930cfaac788a7[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Mon Oct 12 09:28:27 2026 +0530
+
+    remove the pause icon in discover video
+
+[33mcommit 606e983a2b8c77acb0d628713fefc41b72e657db[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Sat Oct 10 08:54:14 2026 +0530
+
+    add some details in it
+
+[33mcommit 46c47d29bfbbb9b70c66d4304e4262e4c4515e0e[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Fri Oct 9 14:40:00 2026 +0530
+
+    feat(vrs): update contact page, WhatsApp redirect, and hero video layout
+
+[33mcommit 037e4a9a9dc5216b668cc898864fa3883e774e95[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Wed Oct 7 09:45:37 2026 +0530
+
+    fix: update consultation booking link
+
+[33mcommit 1d6bf463cae9462bcf5b0551781de3a85e770ef7[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Wed Oct 7 09:36:29 2026 +0530
+
+    fix: update consultation booking link
+
+[33mcommit 021f4542c47af2a17d9070463337af8b2d9a965c[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Mon Oct 5 14:30:00 2026 +0530
+
+    test: use webpack for production build
+
+[33mcommit 0695be0f86cc87159927d5d6cf10476e249c4073[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Mon Oct 5 10:20:12 2026 +0530
+
+    fix: remove Google Fonts build dependency
+
+[33mcommit a718cbbcbf58956b9238bb5d70c74b2ce1ccb2e3[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Sat Oct 3 16:02:05 2026 +0530
+
+    fix the build error
+
+[33mcommit a3f16360588d177cc3ec05af18b0c5a4f24c59bc[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Sat Oct 3 15:44:45 2026 +0530
+
+    today first
+
+[33mcommit 2559e0b5bb015bd3f3167ce169a9599535c8913d[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Sat Oct 3 14:47:08 2026 +0530
+
+    feat: update webinar CTA, consultation link, and remove enquiry form
+
+[33mcommit 72e46ca0b58fde8ea9d93d0bef78a85af0f19320[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Sat Sep 26 17:14:05 2026 +0530
+
+    fix: prevent footer overlap with floating webinar CTA
+
+[33mcommit cc3c54d906ddac892f0f23a8f345d9e09cfe0505[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Sat Sep 26 16:14:00 2026 +0530
+
+    feat: add global 1-to-1 webinar CTA across public pages
+
+[33mcommit 427f904be30618ec61ca0191c29ec9f22a843e47[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Fri Sep 18 15:42:32 2026 +0530
+
+    Update preferred domain to www
+    
+    Co-Authored-By: Claude Opus 5 (1M context) <noreply@anthropic.com>
+
+[33mcommit caaab7c17d980ff416b8d7c83bf3a2ece68bfde6[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Tue Sep 15 16:12:37 2026 +0530
+
+    update the link
+
+[33mcommit b5bbcd1b5f6df497b21dde229681a15b162fdd83[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Tue Sep 15 16:07:01 2026 +0530
+
+    today first
+
+[33mcommit 07c1d236fd6be90824ae326f2624612e1fd46b3f[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Tue Sep 15 11:50:28 2026 +0530
+
+    fix(seo): remove empty robots metadata route
+    
+    Co-Authored-By: Claude Opus 5 (1M context) <noreply@anthropic.com>
+
+[33mcommit 74f00420292cdfa9407dd09e8a36ba3f1220cc73[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Thu Sep 10 11:24:38 2026 +0530
+
+    add card and date filter setup in enquiry page
+
+[33mcommit 8f4ba441d73aeba40b50a3a756f5e91f8cb6487d[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Wed Sep 9 15:35:54 2026 +0530
+
+    update the blog add and show part
+
+[33mcommit 33b7ef13fa22858fbcdec80d24efa61005ec8ff2[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Wed Sep 9 13:53:55 2026 +0530
+
+    add an enquiry form
+
+[33mcommit 4e227b932843616bc897f278c3257454298fe5f4[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Tue Aug 25 11:59:29 2026 +0530
+
+    fix: complete technical SEO and improve user frontend
+    
+    - add www to apex host redirect
+    - fix admin robots and noindex handling
+    - improve image and video loading performance
+    - add skeleton loading for properties and team sections
+    - optimize property data fetching
+    - improve footer spacing, links, and accessibility
+    - improve blog and hero image loading
+    - clean up webinar typing and component styles
+
+[33mcommit dfccf71d22f60797aff77b00d46d8e3c8f485098[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Mon Aug 17 12:39:13 2026 +0530
+
+    complete seo sitemap updation
+
+[33mcommit cd6578cb5b4a4f8a268aaa845cc15b6049ec994d[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Thu Jul 30 14:35:49 2026 +0530
+
+    fix(seo): add homepage canonical tag with trailing slash
+
+[33mcommit 851f87f2476b6493e625ca4adc0ca3e593b8e8d0[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Tue Jul 21 15:46:29 2026 +0530
+
+    update seo sitemap
+
+[33mcommit 715e10401dbdffa9709b83adabf9ebd5a01287c0[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Thu Jul 2 12:06:06 2026 +0530
+
+    seo: improve AI crawler accessibility and inject business schema markup
+    
+    - Update robots.ts to explicitly allow GPTBot, ClaudeBot, PerplexityBot, and other AI crawlers.
+    - Create llms.txt containing AI-readable business summary for VRS RealInvest.
+    - Inject combined Organization, RealEstateAgent, and LocalBusiness JSON-LD schema into root layout.
+    - Copy logo to public directory to serve as a static asset for search engine schema.
+    - Confirm backend does not block AI bot agents.
+
+[33mcommit ddefb58c297b6aef138679fa64ae373acb710d8e[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Wed May 13 12:11:21 2026 +0530
+
+    toady first
+
+[33mcommit 04ee4f884be4831b189d076e7568ae841bd20bc5[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Mon May 11 14:51:32 2026 +0530
+
+    today second
+
+[33mcommit 02abca028d415ead975602b06d9c7bd13744b3db[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Mon May 11 14:45:17 2026 +0530
+
+    today first
+
+[33mcommit 831cd9cc2b1e2f3346ad150d032659cf3f26a89b[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Thu Apr 16 12:02:08 2026 +0530
+
+    upadte the button text
+
+[33mcommit a62e799179bc83e3bca3d0216c2e4b69cd0c2140[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Thu Apr 16 11:23:28 2026 +0530
+
+    again update the application font
+
+[33mcommit f27e03912731e09c88a49b9af92f6d044cd8d923[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Tue Apr 14 12:02:18 2026 +0530
+
+    today
+
+[33mcommit 5c8380a5717f49cf30d2d725d2be25ae0420866e[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Tue Apr 14 11:14:09 2026 +0530
+
+    today first
+
+[33mcommit 660703c3c4432b7cc4bc04acd14965986d153055[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Mon Apr 13 16:27:51 2026 +0530
+
+    done
+
+[33mcommit 3d7817e3a6955c41b02e3fe15280f38185e64411[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Mon Apr 13 16:10:27 2026 +0530
+
+    today first
+
+[33mcommit 1f44da8f1ff112279bf96bf3554a4947a4f4b1ba[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Mon Apr 13 16:06:16 2026 +0530
+
+    today first
+
+[33mcommit 7a623bcefe8a87e322275db4ea0857cfdd7da99b[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Mon Apr 13 14:56:53 2026 +0530
+
+    update the background
+
+[33mcommit 33e07df8f639ac854c28db206436a113e887caed[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Mon Apr 13 12:27:36 2026 +0530
+
+    update the hole website theme
+
+[33mcommit c2780e57b5095555acd4aa3f7545a99ce58b17bf[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Fri Apr 10 15:07:01 2026 +0530
+
+    change all site fonts for client requirments
+
+[33mcommit b7d539b4ce16c97af9e2d9ce552104919ab362da[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Fri Apr 10 14:02:56 2026 +0530
+
+    setup global loader
+
+[33mcommit b801d25e2c2503ec09bde608a17cc199585e5c2f[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Fri Apr 10 11:49:15 2026 +0530
+
+    update the hero section logic and also add the loader
+
+[33mcommit 868d37c2a959881585df9665c007111a45b78e18[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Wed Apr 8 12:53:16 2026 +0530
+
+    update blog part content arrage
+
+[33mcommit fea7d253211869ee006f5dd89ad2f8211e119633[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Wed Apr 8 10:55:40 2026 +0530
+
+    update the user interface
+
+[33mcommit e92d8ab0f9c562c628b6ae06ec6dd0aec9311d0a[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Tue Apr 7 15:36:46 2026 +0530
+
+    update
+
+[33mcommit 59497a04a2ce19c444fbfec124f0a37bdd71c880[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Tue Apr 7 15:22:56 2026 +0530
+
+    update the hole platform colour theme
+
+[33mcommit 152717afa521c6cc572bda7cdc7ffacd3ad707bf[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Tue Apr 7 15:17:02 2026 +0530
+
+    update the hole platform colour theme
+
+[33mcommit bc28329842e2f5f08a663b68d2b8cca3312f0443[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Mon Mar 30 16:50:06 2026 +0530
+
+    today first
+
+[33mcommit 3a2f12ab3d40b65f340cdda4dcae2b93352a74eb[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Mon Mar 30 16:24:03 2026 +0530
+
+    today
+
+[33mcommit 0018d5b68f0d0426edbc60ee1ecf879c628de9ac[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Sun Mar 29 00:10:00 2026 +0530
+
+    todayy
+
+[33mcommit ce0e1b46898e9407530041b425b0998f4afad28d[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Sat Mar 28 23:16:43 2026 +0530
+
+    create 2 pages
+
+[33mcommit 9976bbad448b0747dd18683dace6f80d7159c83a[m
+Merge: 4be0eb2 a1e0cd3
+Author: dk <kukkudanish@gmail.com>
+Date:   Sat Mar 28 11:52:56 2026 +0530
+
+    Merge branch 'main' of https://github.com/dk-pv/VRS-User
+
+[33mcommit 4be0eb2d427d653e886b5c6e962b36fe4bca7427[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Sat Mar 28 11:52:34 2026 +0530
+
+    hh
+
+[33mcommit a1e0cd3ba7c5f3d3b3c064f5a1438c1a0c901f34[m
+Author: projectinshahi <project.inshahi@gmail.com>
+Date:   Tue Mar 24 11:49:45 2026 +0530
+
+    Change output configuration from 'export' to 'standalone'
+
+[33mcommit 4bbb21da918bc928ea0fe69e39a831c89382fe0c[m
+Author: projectinshahi <project.inshahi@gmail.com>
+Date:   Tue Mar 24 10:46:26 2026 +0530
+
+    Add output configuration to next.config.ts
+
+[33mcommit 01c9bd4de310e273eaf252bbd0862f3c9ff05b3d[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Sat Mar 14 22:55:50 2026 +0530
+
+    first commit
+
+[33mcommit 49616c9475cd38381d792a7a84259d8cfe84b441[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Thu Mar 12 17:14:44 2026 +0530
+
+    g
+
+[33mcommit 93341c29ad624f804d8efa48a40f0b285c778f6d[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Wed Mar 11 19:01:38 2026 +0530
+
+    final commit
+
+[33mcommit fcfb9c20c268f0cc484006c4537bbb0978514a22[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Tue Mar 10 11:07:52 2026 +0530
+
+    to
+
+[33mcommit 86a80cb092e934463dd8982cdff6341efa30bb7b[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Tue Mar 10 09:25:08 2026 +0530
+
+    today
+
+[33mcommit 6e4aa4955c40e65234284a9c37b652b2896dd2b7[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Mon Mar 9 11:33:23 2026 +0530
+
+    today first
+
+[33mcommit 92c519478eab73d950b07d74ca9236bba8796a7f[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Wed Mar 4 06:28:55 2026 +0530
+
+    today
+
+[33mcommit e0e81510e31612fb3b688cb0291d4ff0d60243ca[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Mon Mar 2 15:21:54 2026 +0530
+
+    update the ui and layouts
+
+[33mcommit d34c1900d6979f3a98fc26b25239eea48ca382a1[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Mon Mar 2 14:11:42 2026 +0530
+
+    fix the view
+
+[33mcommit 0b243b7a30661f7ac5c7892f3f7cc0a866cef757[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Mon Mar 2 12:59:53 2026 +0530
+
+    j
+
+[33mcommit 48aefe588330b0c7681c910dea43229c301f8c91[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Mon Mar 2 06:07:23 2026 +0530
+
+    ok
+
+[33mcommit 5ce247ea3c15bbdfbcd955803762ff59cee86ac3[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Fri Feb 27 15:52:27 2026 +0530
+
+    fix
+
+[33mcommit d1b0cf65d662968423b05f9d62ea970a9cf51c65[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Fri Feb 27 15:18:08 2026 +0530
+
+    fix
+
+[33mcommit 39c517789eb4f0387b90114547950486dff68f58[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Fri Feb 27 14:46:44 2026 +0530
+
+    today first
+
+[33mcommit b12c6bf98284ac80c0da51ccba50320541e58bbb[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Fri Feb 27 14:26:54 2026 +0530
+
+    update about section with real client data
+
+[33mcommit 0b10ec6873808742e39b8258e9997782276ca53b[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Thu Feb 26 10:56:03 2026 +0530
+
+    today first
+
+[33mcommit 7a572f85b0f6f4679a764718a1e90d7baceadb1b[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Wed Feb 25 12:06:02 2026 +0530
+
+    kk
+
+[33mcommit 25a6c5b0f719db93010cb3a8fc29d54c5a1c18f2[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Wed Feb 25 11:27:07 2026 +0530
+
+    change name case
+
+[33mcommit 33df9972de6af36b8acb5672be1daab832dc8f10[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Wed Feb 25 11:14:21 2026 +0530
+
+    fix
+
+[33mcommit f672afce7aa2c96601d9e0c94d7e8caa194d5ef7[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Tue Feb 24 14:46:14 2026 +0530
+
+    update the map part
+
+[33mcommit 0dd8f916a9090ab3db71c7e506a162b817f285b7[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Tue Feb 24 14:33:42 2026 +0530
+
+    fix
+
+[33mcommit 9d8ba4e605ceb2949670f21b96ecdea7d5ef00ab[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Tue Feb 24 14:20:31 2026 +0530
+
+    touch final work
+
+[33mcommit da428cc5698a25203ac70df3ecee9ade6392dced[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Sat Feb 21 15:11:03 2026 +0530
+
+    kk
+
+[33mcommit c074d4d6619d90976714bc107a49fa1f17fa297f[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Sat Feb 21 15:02:42 2026 +0530
+
+    kk
+
+[33mcommit 0cbd87d52e641d4e769dc76de560eb376cdd61ad[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Sat Feb 21 13:19:22 2026 +0530
+
+    update footer
+
+[33mcommit 021e71a2aed2208cb5dd613cf7e213dc71b1afdf[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Sat Feb 21 13:15:01 2026 +0530
+
+    update hero section button link
+
+[33mcommit d2550e1e9b511026074d4ff4f1b110b7840bf875[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Sat Feb 21 07:44:11 2026 +0530
+
+    today
+
+[33mcommit 23a92bbc7f9f92e600a0fb3744e4564dcee82c57[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Sat Feb 21 06:57:32 2026 +0530
+
+    today first
+
+[33mcommit 7673e217eedcddb79cd803fad7b2f7ac0ae86334[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Fri Feb 20 15:37:44 2026 +0530
+
+    today
+
+[33mcommit ad157ff9e50c1861f728b8c597b1e0a8174dff63[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Fri Feb 20 13:53:34 2026 +0530
+
+    setup review sectionin user
+
+[33mcommit f69d056f0591cc932db3f3f46bfaac200659b07f[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Fri Feb 20 12:27:11 2026 +0530
+
+    setup blog
+
+[33mcommit 3525941d5de317e0177e8e91773e42bb2a552af5[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Thu Feb 19 23:45:12 2026 +0530
+
+    setup dynamic Text and Video Textimolias and Team members
+
+[33mcommit 61eaeb3788b28e650397def1f45d7b1f324ff921[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Thu Feb 19 19:50:46 2026 +0530
+
+    setup dynamic discover video section
+
+[33mcommit 4c6df4fe6c1a98b34e35afdc01576ce4c2533c26[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Thu Feb 19 12:08:29 2026 +0530
+
+    setup dynamic property showcase section
+
+[33mcommit 2afda9f05f3b62a345c9dfd8836ea36a3b15590f[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Thu Feb 19 11:56:50 2026 +0530
+
+    dynamicaly set secured properties
+
+[33mcommit 280ec0363ff50c64a3a53ad01a72fc57ae4208d5[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Thu Feb 19 10:14:43 2026 +0530
+
+    setup dynamic home page
+
+[33mcommit 1bf23cde750e78d68a654b8ff4dec83c29bbd966[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Wed Feb 18 10:37:30 2026 +0530
+
+    today first
+
+[33mcommit 8c32059dbf59c97b89236b4a1ea8216e9785da26[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Wed Feb 18 09:22:15 2026 +0530
+
+    today first
+
+[33mcommit 95582181b89b40e562f1da656d63e940bef9a4dd[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Wed Feb 18 08:47:09 2026 +0530
+
+    today first
+
+[33mcommit 22b97f9cb05ed8b29dcc0120573d02fc24b7e699[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Wed Feb 18 00:16:04 2026 +0530
+
+    fix the hero section problem
+
+[33mcommit cc130859bf7faa54d65fa9c3fc2c8ce0738f98f4[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Tue Feb 17 00:45:44 2026 +0530
+
+    start work admin panel and coonect data hero dynamicaly
+
+[33mcommit efb086cf6ac989eb9a9115ac6786043c3dec9c90[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Mon Feb 16 02:33:54 2026 +0530
+
+    update  footer style
+
+[33mcommit 9291627566a31fb49ad77bd4c3a12a75782997a4[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Sun Feb 15 11:17:27 2026 +0530
+
+    setup contact page and navlinks
+
+[33mcommit f7dd540717fb772b7c4e5261d4f42103077de478[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Sun Feb 15 10:40:53 2026 +0530
+
+    setup full landing page
+
+[33mcommit ea8e13a1a2939287d771f975cb2aa800d160e27c[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Sat Feb 14 09:05:48 2026 +0530
+
+    add contry map
+
+[33mcommit 1a6b95a84155f694864717abd62a77f2733b5fad[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Fri Feb 13 12:04:04 2026 +0530
+
+    in about section add  whoo choose us part
+
+[33mcommit c8aa77c03659d95a1398995e70f6ff3533f0d649[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Fri Feb 13 11:56:40 2026 +0530
+
+    some updation in  about part
+
+[33mcommit 54b4f55d41366a4481071ceb16d5c177551767a5[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Fri Feb 13 11:52:29 2026 +0530
+
+    setup about
+
+[33mcommit 5d3fecb0fbac6074b7673c6af50daee498414a99[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Fri Feb 13 11:52:00 2026 +0530
+
+    setup about
+
+[33mcommit 5e6a5281a00661b2b1b6d81cdf379c1947b0947f[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Fri Feb 13 11:44:32 2026 +0530
+
+    setup Navbar , Footer , Hero and Property section
+
+[33mcommit db8a3e98237737bc06cdab6ffeb3812fad6a3ffd[m
+Author: dk <kukkudanish@gmail.com>
+Date:   Fri Feb 13 11:39:38 2026 +0530
+
+    first commit
